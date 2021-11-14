@@ -125,5 +125,7 @@ none
 
 ## Version 1.0.1 Release Notes
 * Bug Fix to prevent a Traceback      
-  
+
+## Version 1.0.2 Release Notes
+* CSV file searched recursively  
 
