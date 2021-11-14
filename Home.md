@@ -121,6 +121,9 @@ none
 # Release Notes
 
 ## Version 1.0.0 Release Notes
-* Initial version   
+* Initial version - KO  
+
+## Version 1.0.1 Release Notes
+* Bug Fix to prevent a Traceback      
   
 
