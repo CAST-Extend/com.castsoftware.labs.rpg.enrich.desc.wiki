@@ -124,8 +124,10 @@ none
 * Initial version - KO  
 
 ## Version 1.0.1 Release Notes
-* Bug Fix to prevent a Traceback      
+* Bug Fix to prevent a Traceback 
 
 ## Version 1.0.2 Release Notes
-* CSV file searched recursively  
+* CSV file searched recursively - KO in env #2   
 
+## Version 1.0.3 Release Notes
+* Tested successfully on 2 different environments.    
