@@ -60,16 +60,23 @@ This configuration is plug-and-play.
 <a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
 
-Deliver RPG source files, SQL source files, and a CSV file extracted from IBM iSeries.    
-Perform a normal SQL Analyzer analysis (Product extension).    
-Perform a normal IBM RPG Analyzers analysis (Product extension).  
+Using command `Display File Description (DSPFD)`, **Extract** the list of RPG programs, Display Files, Printer Files, Physical Files, Logical Files, ... into a **CSV file with 3 columns**:   
+
+| Column name       | type   | Description |
+| ------------------|:------:|-------------|
+| MLNAME            |char(10)|The member name.|
+| MLSEU             |char(10)|The legacy SEU attribute column. See MLSEU2 for current value.| 
+| MLMTXT            |char(50)|Member text description. This is the added property, when the MLNAME match a source file delivered and analyzed| 
+
+Deliver RPG source files, SQL source files, and a CSV file extracted from IBM iSeries, and placed at the root of the source code delivery.      
+Perform a normal SQL Analyzer analysis (Product extension), combined with a normal IBM RPG Analyzers analysis (Product extension).  
 
 <a name="Analysis"></a>
 ## Analysis processing
 
 Analysis will be conducted as follow:       
 At End of analysis (SQL Analyzer and IBM RPG Analyzers will have already run), the Extension point End Application is launched.   
-There the `com.castsoftware.labs.rpg.enrich.desc` extension will saved PDM description taken from CSV file for the matching RPG objects of same name.
+There the `com.castsoftware.labs.rpg.enrich.desc` extension will save PDM description taken from CSV file for the matching RPG objects of same name.  
 
 <a name="Checks"></a>
 ## Checks to be performed upon analysis
